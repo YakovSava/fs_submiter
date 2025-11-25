@@ -1,0 +1,7 @@
+delay_min = 2
+delay_max = 5
+max_retries = 3
+username = "username"
+password = "password"
+server_mode = false
+debug = true
